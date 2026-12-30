@@ -33,7 +33,14 @@ O ping, o tracert e o MTR são do próprio programa: não chamam o `ping.exe` ne
 
 ## Instalar
 
-Baixe `OmniTerm-Instalador.exe` na pasta [downloads](downloads) e abra. Não precisa de administrador. Quem não quer instalar pode usar `OmniTerm-portatil.zip`: extraia e abra o `omniterm.exe`.
+**[Baixar o OmniTerm portátil](https://github.com/Samuel1375/OmniTerm/raw/main/downloads/OmniTerm-portatil.zip)**, para Windows 10 e 11 de 64 bits.
+
+1. Extraia o zip em uma pasta sua, como Documentos.
+2. Abra o `omniterm.exe`. Não precisa instalar nem de administrador.
+
+Para atualizar, use **Configurações > Atualização**: o zip novo vai para a pasta Downloads, e você troca a pasta. Hosts e senhas continuam salvos.
+
+> **Sobre o instalador:** o Windows Defender está bloqueando o `OmniTerm-Instalador.exe` da versão 0.6.0 como `Trojan:Win32/Ulthar.A!ml`. Tudo indica um alarme falso: o mesmo Defender não encontrou ameaça no programa nem no zip portátil. Enquanto isso não se resolve, use o portátil. Não desative o antivírus.
 
 O programa não tem certificado pago, então o Windows pode mostrar um aviso na primeira vez. Clique em **Mais informações** e depois em **Executar assim mesmo**. Os códigos para conferir os arquivos estão em `downloads/SHA256SUMS.txt`.
 
