@@ -1,0 +1,2 @@
+78343b3e1df0d2182e8ef19ecf37352ff786cf51deaead7e01d0e7161d0479d7  OmniTerm-Instalador.exe
+77846439b8b1aa01efc0176a535f54ea2138c4f5b0342afda5980b96a2f247b0  OmniTerm-portatil.zip

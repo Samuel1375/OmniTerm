@@ -1,0 +1,25 @@
+{
+  "versao": "0.6.0",
+  "assinatura": "QoihIYVHhNR0KiPlbWmV7S4HVc8aLtRtwK1bbq/7hGc9h+dVLQs40OpnpNuMMCkzqCI4GINX0YJ94HqJ4bfLCA==",
+  "data": "30/12/2026",
+  "novidades": [
+    "Backups criptografados, que só abrem no OmniTerm. Dá para guardar uma cópia da chave, criptografar os antigos, salvar em texto e apagar os que você escolher.",
+    "Comparar backups: mostra o que mudou entre duas versões da configuração.",
+    "Backup do roteador Datacom, que usa outro sistema.",
+    "Claude e Gemini ao lado do terminal, pelo site ou com a sua chave.",
+    "Monitor de equipamentos, calculadora de sub-rede e velocidade entre dois pontos.",
+    "Descobrir: MAC e nome de quem está atrás de um roteador, consultando o próprio roteador.",
+    "Busca rápida com Ctrl+K, luz de disponibilidade na lista e cor por pasta.",
+    "Atualizações assinadas: o programa só aceita versões publicadas por quem tem a chave."
+  ],
+  "instalador": {
+    "arquivo": "OmniTerm-Instalador.exe",
+    "sha256": "78343b3e1df0d2182e8ef19ecf37352ff786cf51deaead7e01d0e7161d0479d7",
+    "bytes": 6463332
+  },
+  "portatil": {
+    "arquivo": "OmniTerm-portatil.zip",
+    "sha256": "77846439b8b1aa01efc0176a535f54ea2138c4f5b0342afda5980b96a2f247b0",
+    "bytes": 8637797
+  }
+}

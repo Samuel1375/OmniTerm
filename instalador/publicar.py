@@ -15,7 +15,7 @@ with zipfile.ZipFile(zipf, "w", zipfile.ZIP_DEFLATED) as z:
         z.write(src, f"OmniTerm/{name}")
 info = lambda p: {"arquivo": p.name, "sha256": hashlib.sha256(p.read_bytes()).hexdigest(), "bytes": p.stat().st_size}
 data = {"versao": version, "data": m[1], "novidades": re.findall(r"^- (.+)$", m[2], re.M), "instalador": info(exe), "portatil": info(zipf)}
-(D / "versao.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+(D / "versao.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 subprocess.run(["cargo", "run", "-q", "-p", "omniterm-core", "--example", "assinar", "--", str(D / "versao.json")], cwd=R, check=True)
-(D / "SHA256SUMS.txt").write_text("".join(f"{data[k]['sha256']}  {data[k]['arquivo']}\n" for k in ("instalador", "portatil")))
+(D / "SHA256SUMS.txt").write_text("".join(f"{data[k]['sha256']}  {data[k]['arquivo']}\n" for k in ("instalador", "portatil")), newline="\n")
 print(json.dumps(data, ensure_ascii=False, indent=2))

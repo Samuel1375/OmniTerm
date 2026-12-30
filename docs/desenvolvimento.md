@@ -32,7 +32,7 @@ No Windows, o ping usa a API `IcmpSendEcho`, que não pede administrador. Na ser
 
     cd ui; npm.cmd ci; npm.cmd run build; cd ..
     cargo build --release -p omniterm --features tauri/custom-protocol
-    cd instalador; makensis omniterm.nsi; cd ..
+    cd instalador; & "${env:ProgramFiles(x86)}\NSIS\makensis.exe" -INPUTCHARSET UTF8 omniterm.nsi; cd ..
 
 O programa sai em `target/release/omniterm.exe` e o instalador em `instalador/OmniTerm-Instalador.exe`.
 

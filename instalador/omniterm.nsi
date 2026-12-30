@@ -6,7 +6,7 @@ Unicode true
 !define VERSAO "0.6.0"
 !define EXE "omniterm.exe"
 !define DESINST "Software\Microsoft\Windows\CurrentVersion\Uninstall"
-!define ALVO "../target/release"
+!define ALVO "..\target\release"
 Name "${NOME}"
 OutFile "OmniTerm-Instalador.exe"
 InstallDir "$LOCALAPPDATA\Programs\${CURTO}"
@@ -55,14 +55,14 @@ Section
   ${EndIf}
   SetOutPath $INSTDIR
   ClearErrors
-  File "/oname=${EXE}" "${ALVO}/omniterm.exe"
+  File "/oname=${EXE}" "${ALVO}\omniterm.exe"
   ${If} ${Errors}
     MessageBox MB_OK|MB_ICONEXCLAMATION "Feche o ${CURTO} e rode o instalador de novo." /SD IDOK
     SetErrorLevel 2
     Abort
   ${EndIf}
-  File "../LICENCAS.txt"
-  File "/oname=LICENSE.txt" "../LICENSE"
+  File "..\LICENCAS.txt"
+  File "/oname=LICENSE.txt" "..\LICENSE"
   WriteUninstaller "$INSTDIR\desinstalar.exe"
   CreateShortcut "$SMPROGRAMS\${NOME}.lnk" "$INSTDIR\${EXE}"
   CreateShortcut "$DESKTOP\${CURTO}.lnk" "$INSTDIR\${EXE}"
