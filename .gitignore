@@ -1,0 +1,15 @@
+target
+target-win
+node_modules
+dist
+instalador/*.exe
+src-tauri/gen
+graphify-out
+.claude
+__pycache__
+*.db
+*.omnibkp
+*.omnikey
+*.omniterm
+*.omnicred
+.env*

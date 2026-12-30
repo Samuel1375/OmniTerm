@@ -1,0 +1,2 @@
+{ "identifier": "default", "description": "Telas do aplicativo. Os sites do Claude e do Gemini ficam de fora, mesmo dentro da janela.", "webviews": ["main", "w-*"],
+  "permissions": ["core:default", "core:window:allow-set-title", "core:window:allow-destroy"] }
